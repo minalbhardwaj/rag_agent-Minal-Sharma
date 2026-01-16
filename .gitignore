@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+dist/
+build/
+*.egg-info/
+.env
+.DS_Store
+rag_agent/chroma_db/
+rag_agent/test_chroma_db/
